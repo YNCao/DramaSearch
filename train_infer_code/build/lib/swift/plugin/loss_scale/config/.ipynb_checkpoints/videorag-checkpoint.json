@@ -1,0 +1,6 @@
+{
+    "<think>.*?</think>": [1.0],
+    "<search>.*?</search>": [2.0],
+    "<result>.*?</result>": [0.0],
+    "<answer>.*?</answer>": [1.0]
+}
